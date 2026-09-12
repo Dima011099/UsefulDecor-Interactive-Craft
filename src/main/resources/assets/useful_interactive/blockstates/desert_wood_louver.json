@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "useful_interactive:block/desert_wood_louver" },
+    "facing=east": { "model": "useful_interactive:block/desert_wood_louver", "y": 90 },
+    "facing=south": { "model": "useful_interactive:block/desert_wood_louver", "y": 180 },
+    "facing=west": { "model": "useful_interactive:block/desert_wood_louver", "y": 270 }
+  }
+}

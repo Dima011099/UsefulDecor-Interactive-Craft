@@ -54,6 +54,14 @@ public class ModItemGroups {
                         entries.accept(ModArchitecturalBlocks.SPIDER_WINDOW_1);
                         entries.accept(ModArchitecturalBlocks.SPIDER_WINDOW_2);
 
+                        entries.accept(ModArchitecturalBlocks.DESERT_BAMBOO_GRATE_BLOCK);
+                        entries.accept(ModArchitecturalBlocks.DESERT_COLORS_WINDOW_BLOCK);
+                        entries.accept(ModArchitecturalBlocks.DESERT_FRAMED_WINDOW_BLOCK);
+                        entries.accept(ModArchitecturalBlocks.DESERT_SHUTTERS_BLOCK);
+                        entries.accept(ModArchitecturalBlocks.DESERT_TERRACOTTA_GRATE_BLOCK);
+                        entries.accept(ModArchitecturalBlocks.DESERT_WOOD_LOUVER_BLOCK);
+                        entries.accept(ModArchitecturalBlocks.DESERT_SANDSTONE_GRATE_BLOCK);
+
                         /* Garden */
                         entries.accept(ModArchitecturalBlocks.BIRCH_GARDEN_TRELLIS_BLOCK);
                         entries.accept(ModArchitecturalBlocks.BIRCH_DECORATIVE_STRIP_1_BLOCK);

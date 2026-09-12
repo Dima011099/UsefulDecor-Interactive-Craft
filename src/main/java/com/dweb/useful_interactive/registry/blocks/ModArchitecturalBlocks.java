@@ -48,6 +48,14 @@ public class ModArchitecturalBlocks {
     public static final ResourceKey<Block> DARK_WINDOW_KEY = ModBlocks.createBlockKey("dark_window");
     public static final ResourceKey<Block> SPIDER_WINDOW_1_KEY = ModBlocks.createBlockKey("spider_window1");
     public static final ResourceKey<Block> SPIDER_WINDOW_2_KEY = ModBlocks.createBlockKey("spider_window2");
+        
+    public static final ResourceKey<Block> DESERT_BAMBOO_GRATE_KEY = ModBlocks.createBlockKey("desert_bamboo_grate");
+    public static final ResourceKey<Block> DESERT_COLORS_WINDOW_KEY = ModBlocks.createBlockKey("desert_colors_window");
+    public static final ResourceKey<Block> DESERT_FRAMED_WINDOW_KEY = ModBlocks.createBlockKey("desert_framed_window");
+    public static final ResourceKey<Block> DESERT_SANDSTONE_GRATE_KEY = ModBlocks.createBlockKey("desert_sandstone_grate");
+    public static final ResourceKey<Block> DESERT_SHUTTERS_KEY = ModBlocks.createBlockKey("desert_shutters");
+    public static final ResourceKey<Block> DESERT_TERRACOTTA_GRATE_KEY = ModBlocks.createBlockKey("desert_terracotta_grate");
+    public static final ResourceKey<Block> DESERT_WOOD_LOUVER_KEY = ModBlocks.createBlockKey("desert_wood_louver");
 
     public static final ResourceKey<Block> BIRCH_GARDEN_TRELLIS_KEY = ModBlocks.createBlockKey("birch_garden_trellis");
     public static final ResourceKey<Block> BIRCH_DECORATIVE_STRIP_1_KEY = ModBlocks.createBlockKey("birch_decorative_strip_1");
@@ -145,6 +153,30 @@ public class ModArchitecturalBlocks {
     public static final Block DARK_WINDOW = ModBlocks.registerBlock(
             new HorizontalPaneBlock(createGlassPaneProps(DARK_WINDOW_KEY)), DARK_WINDOW_KEY
     );
+
+    public static final Block DESERT_BAMBOO_GRATE_BLOCK = ModBlocks.registerBlock(
+            new HorizontalPaneBlock(createGlassPaneProps(DESERT_BAMBOO_GRATE_KEY)), DESERT_BAMBOO_GRATE_KEY
+    );
+    public static final Block DESERT_COLORS_WINDOW_BLOCK = ModBlocks.registerBlock(
+            new HorizontalPaneBlock(createGlassPaneProps(DESERT_COLORS_WINDOW_KEY)), DESERT_COLORS_WINDOW_KEY
+    );
+    public static final Block DESERT_FRAMED_WINDOW_BLOCK = ModBlocks.registerBlock(
+            new HorizontalPaneBlock(createGlassPaneProps(DESERT_FRAMED_WINDOW_KEY)), DESERT_FRAMED_WINDOW_KEY
+    );
+    public static final Block DESERT_SHUTTERS_BLOCK = ModBlocks.registerBlock(
+            new HorizontalPaneBlock(createGlassPaneProps(DESERT_SHUTTERS_KEY)), DESERT_SHUTTERS_KEY
+    );
+    public static final Block DESERT_SANDSTONE_GRATE_BLOCK = ModBlocks.registerBlock(
+            new HorizontalPaneBlock(createGlassPaneProps(DESERT_SANDSTONE_GRATE_KEY)), DESERT_SANDSTONE_GRATE_KEY
+    );
+    public static final Block DESERT_WOOD_LOUVER_BLOCK = ModBlocks.registerBlock(
+            new HorizontalPaneBlock(createGlassPaneProps(DESERT_WOOD_LOUVER_KEY)), DESERT_WOOD_LOUVER_KEY
+    );
+    public static final Block DESERT_TERRACOTTA_GRATE_BLOCK = ModBlocks.registerBlock(
+            new HorizontalPaneBlock(createGlassPaneProps(DESERT_TERRACOTTA_GRATE_KEY)), DESERT_TERRACOTTA_GRATE_KEY
+    );
+    
+
 
     public static final Block SPIDER_WINDOW_1 = ModBlocks.registerBlock(
             new HorizontalPaneBlock(createGlassPaneProps(SPIDER_WINDOW_1_KEY)), SPIDER_WINDOW_1_KEY

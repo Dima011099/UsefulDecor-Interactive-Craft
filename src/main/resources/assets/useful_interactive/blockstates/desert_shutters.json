@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "useful_interactive:block/desert_shutters" },
+    "facing=east": { "model": "useful_interactive:block/desert_shutters", "y": 90 },
+    "facing=south": { "model": "useful_interactive:block/desert_shutters", "y": 180 },
+    "facing=west": { "model": "useful_interactive:block/desert_shutters", "y": 270 }
+  }
+}
