@@ -24,7 +24,15 @@
       "useful_interactive:dark_window",
       "useful_interactive:spider_window1",
       "useful_interactive:spider_window2",
-      "useful_interactive:vampire_window"
+      "useful_interactive:vampire_window",
+
+      "useful_interactive:desert_bamboo_grate",
+      "useful_interactive:desert_colors_window",
+      "useful_interactive:desert_framed_window",
+      "useful_interactive:desert_sandstone_grate",
+      "useful_interactive:desert_shutters",
+      "useful_interactive:desert_terracotta_grate",
+      "useful_interactive:desert_wood_louver"
     ]
   }
 }

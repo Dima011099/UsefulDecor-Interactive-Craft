@@ -126,6 +126,23 @@
   "item.useful_interactive.desert_fortress_door": "Desert Fortress Door",
   "item.useful_interactive.desert_temple_door": "Desert Temple Door",
   "item.useful_interactive.desert_town_door": "Desert Village Door",
-  "item.useful_interactive.desert_woven_door": "Desert Woven Door"
+  "item.useful_interactive.desert_woven_door": "Desert Woven Door",
+
+
+    "block.useful_interactive.desert_bamboo_grate": "Desert Bamboo Grate",
+    "item.useful_interactive.desert_bamboo_grate": "Desert Bamboo Grate",
+    "block.useful_interactive.desert_colors_window": "Desert Colors Window",
+    "item.useful_interactive.desert_colors_window": "Desert Colors Window",
+    "block.useful_interactive.desert_framed_window": "Desert Framed Window",
+    "item.useful_interactive.desert_framed_window": "Desert Framed Window",
+    "block.useful_interactive.desert_sandstone_grate": "Desert Sandstone Grate",
+    "item.useful_interactive.desert_sandstone_grate": "Desert Sandstone Grate",
+    "block.useful_interactive.desert_shutters": "Desert Shutters",
+    "item.useful_interactive.desert_shutters": "Desert Shutters",
+    "block.useful_interactive.desert_terracotta_grate": "Desert Terracotta Grate",
+    "item.useful_interactive.desert_terracotta_grate": "Desert Terracotta Grate",
+    "block.useful_interactive.desert_wood_louver": "Desert Wood Louver",
+    "item.useful_interactive.desert_wood_louver": "Desert Wood Louver"
+
 
 }

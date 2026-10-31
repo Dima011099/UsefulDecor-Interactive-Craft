@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "desert_window",
+  "category": "building",
+  "pattern": [
+    "BB ",
+    "BB ",
+    "BB "
+  ],
+  "key": {
+    "B": [
+      "minecraft:bamboo_planks"
+    ]
+  },
+  "result": {
+    "id": "useful_interactive:desert_shutters",
+    "count": 2
+  }
+}

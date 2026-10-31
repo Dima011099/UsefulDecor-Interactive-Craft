@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "desert_window",
+  "category": "building",
+  "pattern": [
+    "BGB",
+    "BGB",
+    "BGB"
+  ],
+  "key": {
+    "B": [
+      "minecraft:bamboo_planks"
+    ],
+    "G": [
+      "minecraft:glass_pane"
+    ]
+  },
+  "result": {
+    "id": "useful_interactive:desert_framed_window",
+    "count": 3
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "desert_window",
+  "category": "building",
+  "pattern": [
+    "BYB",
+    "BOB",
+    "BYB"
+  ],
+  "key": {
+    "B": [
+      "minecraft:bamboo_planks"
+    ],
+    "Y": [
+      "minecraft:yellow_stained_glass_pane"
+    ],
+    "O": [
+      "minecraft:orange_stained_glass_pane"
+    ]
+  },
+  "result": {
+    "id": "useful_interactive:desert_colors_window",
+    "count": 3
+  }
+}

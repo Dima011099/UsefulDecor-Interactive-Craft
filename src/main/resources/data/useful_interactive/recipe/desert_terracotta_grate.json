@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "desert_window",
+  "category": "building",
+  "pattern": [
+    "TGT",
+    "TGT",
+    "TGT"
+  ],
+  "key": {
+    "T": [
+      "minecraft:orange_terracotta"
+    ],
+    "G": [
+      "minecraft:glass_pane"
+    ]
+  },
+  "result": {
+    "id": "useful_interactive:desert_terracotta_grate",
+    "count": 4
+  }
+}

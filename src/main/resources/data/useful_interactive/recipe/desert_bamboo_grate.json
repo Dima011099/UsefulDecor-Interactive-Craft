@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "desert_window",
+  "category": "building",
+  "pattern": [
+    "BMB",
+    "BMB",
+    "BMB"
+  ],
+  "key": {
+    "B": [
+      "minecraft:bamboo_planks"
+    ],
+    "M": [
+      "minecraft:bamboo_mosaic"
+    ]
+  },
+  "result": {
+    "id": "useful_interactive:desert_bamboo_grate",
+    "count": 4
+  }
+}
