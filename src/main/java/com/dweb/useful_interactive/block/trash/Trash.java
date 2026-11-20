@@ -49,7 +49,7 @@ public class Trash extends Block {
             ItemStack stackInHand = player.getItemInHand(InteractionHand.MAIN_HAND);
             if(!stackInHand.isEmpty()){
                 player.setItemInHand(InteractionHand.MAIN_HAND, ItemStack.EMPTY);
-                level.playSound(null, pos, SoundEvents.SULFUR_BREAK, SoundSource.BLOCKS, 1.0F, 1.0F);
+                level.playSound(null, pos,/*  SoundEvents.SULFUR_BREAK*/ SoundEvents.SULFUR_CUBE_DEATH, SoundSource.BLOCKS, 1.0F, 1.0F);
                 return InteractionResult.SUCCESS;
             }
         }

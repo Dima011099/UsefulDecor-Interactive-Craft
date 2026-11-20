@@ -52,29 +52,30 @@ public class KeyBoxScreenHandler extends AbstractContainerMenu {
             @Override
             public void onTake(Player player, ItemStack stack) {//onTakeItem
                 ItemStack itemStack = inputInventory.getItem(0).copy();
-
+if (!player.level().isClientSide()) {
                 consumeIngredients(input);
                 stack.getItem().onCraftedBy(stack, player); //getEntityWorld -> level onCraft
 
                 inputInventory.setItem(0, itemStack); //setStack
                 if(itemStack != ItemStack.EMPTY && itemStack.is(KeyItem.MY_ITEM))//itemStack.getItem() == KeyItem.MY_ITEM
                     stack.set(ModComponentType.KEY_F_CLOSE, itemStack.get(ModComponentType.KEY_F_CLOSE));
+}
             }
         });
 
-        this.addSlot(new SpecificItemSlot(inputInventory, 0, 52, 22));
-        this.addSlot(new Slot(inputInventory, 1, 26, 47));
-        this.addSlot(new Slot(inputInventory, 2, 52, 47));
-        this.addSlot(new Slot(inputInventory, 3, 76, 47));
+        this.addSlot(new SpecificItemSlot(inputInventory, 0, 52, 22, Slot.Section.INPUT));
+        this.addSlot(new Slot(inputInventory, 1, 26, 47, Slot.Section.INPUT));
+        this.addSlot(new Slot(inputInventory, 2, 52, 47, Slot.Section.INPUT));
+        this.addSlot(new Slot(inputInventory, 3, 76, 47, Slot.Section.INPUT));
 
         for (int i = 0; i < 3; ++i) {
             for (int j = 0; j < 9; ++j) {
-                this.addSlot(new Slot(playerInventory, j + i * 9 + 9, 8 + j * 18, 84 + i * 18));
+                this.addSlot(new Slot(playerInventory, j + i * 9 + 9, 8 + j * 18, 84 + i * 18, Slot.Section.INVENTORY));
             }
         }
 
         for (int i = 0; i < 9; ++i) {
-            this.addSlot(new Slot(playerInventory, i, 8 + i * 18, 142));
+            this.addSlot(new Slot(playerInventory, i, 8 + i * 18, 142, Slot.Section.HOTBAR));
         }
     }
 
@@ -197,8 +198,8 @@ public class KeyBoxScreenHandler extends AbstractContainerMenu {
 }
 @SuppressWarnings("null")
 class SpecificItemSlot extends Slot {
-    public SpecificItemSlot(Container inventory, int index, int x, int y) {
-        super(inventory, index, x, y);
+    public SpecificItemSlot(Container inventory, int index, int x, int y, Slot.Section section) {
+        super(inventory, index, x, y, section);
     }
 /* 
     @Override

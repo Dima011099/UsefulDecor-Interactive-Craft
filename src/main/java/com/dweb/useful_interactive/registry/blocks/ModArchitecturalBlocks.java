@@ -4,8 +4,12 @@ import com.dweb.useful_interactive.block.door.DoorDecor;
 import com.dweb.useful_interactive.block.window.HorizontalDecorativePaneBlock;
 import com.dweb.useful_interactive.block.window.HorizontalPaneBlock;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.Block;/* 
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.DoubleBlockCombiner.BlockType;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;*/
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+//import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.material.MapColor;
@@ -69,16 +73,16 @@ public class ModArchitecturalBlocks {
     // --- Doors ---
 
     public static final Block OAK_DECOR_DOOR = ModBlocks.registerBlock(
-            new DoorDecor(BlockSetType.OAK, createWoodenDoorProps(OAK_DECOR_DOOR_KEY)), OAK_DECOR_DOOR_KEY
+            new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(OAK_DECOR_DOOR_KEY)), OAK_DECOR_DOOR_KEY
     );
 
     public static final Block OAK_GLASS_DECOR_DOOR = ModBlocks.registerBlock(
-            new DoorDecor(BlockSetType.OAK, createWoodenDoorProps(OAK_GLASS_DECOR_DOOR_KEY)), OAK_GLASS_DECOR_DOOR_KEY
+            new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(OAK_GLASS_DECOR_DOOR_KEY)), OAK_GLASS_DECOR_DOOR_KEY
     );
 
     public static final Block METAL_DECOR_DOOR = ModBlocks.registerBlock(
         new DoorDecor(
-                BlockSetType.OAK, 
+                BlockSetType./*OAK*/DEFAULT_WOOD, 
                 BlockBehaviour.Properties.of() // BlockBehaviour.Properties.of()
                         .mapColor(MapColor.METAL)
                         .setId(METAL_DECOR_DOOR_KEY) //setId
@@ -88,42 +92,42 @@ public class ModArchitecturalBlocks {
         METAL_DECOR_DOOR_KEY
     );
     public static final Block BIRCH_DECOR_DOOR = ModBlocks.registerBlock(
-            new DoorDecor(BlockSetType.BIRCH, createWoodenDoorProps(BIRCH_DECOR_DOOR_KEY).mapColor(MapColor.SAND)), BIRCH_DECOR_DOOR_KEY
+            new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(BIRCH_DECOR_DOOR_KEY).mapColor(MapColor.SAND)), BIRCH_DECOR_DOOR_KEY
     );
 
     public static final Block GLASS_DECOR_DOOR = ModBlocks.registerBlock(
-            new DoorDecor(BlockSetType.BIRCH, createWoodenDoorProps(GLASS_DECOR_DOOR_KEY).mapColor(MapColor.SAND)), GLASS_DECOR_DOOR_KEY
+            new DoorDecor(BlockSetType./*BIRCH*/DEFAULT_WOOD, createWoodenDoorProps(GLASS_DECOR_DOOR_KEY).mapColor(MapColor.SAND)), GLASS_DECOR_DOOR_KEY
     );
 
     public static final Block DARK_DOOR_BLOCK = ModBlocks.registerBlock(
-            new DoorDecor(BlockSetType.BIRCH, createWoodenDoorProps(DARK_DOOR_KEY).mapColor(MapColor.SAND)), DARK_DOOR_KEY
+            new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(DARK_DOOR_KEY).mapColor(MapColor.SAND)), DARK_DOOR_KEY
     );
     public static final Block FORSET_DOOR_BLOCK = ModBlocks.registerBlock(
-            new DoorDecor(BlockSetType.BIRCH, createWoodenDoorProps(FOREST_DOOR_KEY).mapColor(MapColor.SAND)), FOREST_DOOR_KEY
+            new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(FOREST_DOOR_KEY).mapColor(MapColor.SAND)), FOREST_DOOR_KEY
     );
     public static final Block NIGHT_DOOR_BLOCK = ModBlocks.registerBlock(
-            new DoorDecor(BlockSetType.BIRCH, createWoodenDoorProps(NIGHT_DOOR_KEY).mapColor(MapColor.SAND)), NIGHT_DOOR_KEY
+            new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(NIGHT_DOOR_KEY).mapColor(MapColor.SAND)), NIGHT_DOOR_KEY
     );
     public static final Block SPIDER_DOOR_BLOCK = ModBlocks.registerBlock(
-            new DoorDecor(BlockSetType.BIRCH, createWoodenDoorProps(SPIDER_DOOR_KEY).mapColor(MapColor.SAND)), SPIDER_DOOR_KEY
+            new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(SPIDER_DOOR_KEY).mapColor(MapColor.SAND)), SPIDER_DOOR_KEY
     );
     public static final Block VAMPIRE_DOOR_BLOCK = ModBlocks.registerBlock(
-            new DoorDecor(BlockSetType.BIRCH, createWoodenDoorProps(VAMPIRE_DOOR_KEY).mapColor(MapColor.SAND)), VAMPIRE_DOOR_KEY
+            new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(VAMPIRE_DOOR_KEY).mapColor(MapColor.SAND)), VAMPIRE_DOOR_KEY
     );
     
 
 
         public static final Block DESERT_FORTRESS_DOOR_BLOCK = ModBlocks.registerBlock(
-                new DoorDecor(BlockSetType.BIRCH, createWoodenDoorProps(DESERT_FORTRESS_DOOR_KEY).mapColor(MapColor.SAND)), DESERT_FORTRESS_DOOR_KEY
+                new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(DESERT_FORTRESS_DOOR_KEY).mapColor(MapColor.SAND)), DESERT_FORTRESS_DOOR_KEY
         );
         public static final Block DESERT_TEMPLE_DOOR_BLOCK = ModBlocks.registerBlock(
-                new DoorDecor(BlockSetType.BIRCH, createWoodenDoorProps(DESERT_TEMPLE_DOOR_KEY).mapColor(MapColor.SAND)), DESERT_TEMPLE_DOOR_KEY
+                new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(DESERT_TEMPLE_DOOR_KEY).mapColor(MapColor.SAND)), DESERT_TEMPLE_DOOR_KEY
         );
         public static final Block DESERT_TOWN_DOOR_BLOCK = ModBlocks.registerBlock(
-                new DoorDecor(BlockSetType.BIRCH, createWoodenDoorProps(DESERT_TOWN_DOOR_KEY).mapColor(MapColor.SAND)), DESERT_TOWN_DOOR_KEY
+                new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(DESERT_TOWN_DOOR_KEY).mapColor(MapColor.SAND)), DESERT_TOWN_DOOR_KEY
         );
         public static final Block DESERT_WOVEN_DOOR_BLOCK = ModBlocks.registerBlock(
-                new DoorDecor(BlockSetType.BIRCH, createWoodenDoorProps(DESERT_WOVEN_DOOR_KEY).mapColor(MapColor.SAND)), DESERT_WOVEN_DOOR_KEY
+                new DoorDecor(BlockSetType.DEFAULT_WOOD, createWoodenDoorProps(DESERT_WOVEN_DOOR_KEY).mapColor(MapColor.SAND)), DESERT_WOVEN_DOOR_KEY
         );
 
     // --- Glass Panes ---
@@ -210,7 +214,7 @@ public class ModArchitecturalBlocks {
                 .mapColor(MapColor.WOOD)
                 .setId(key)
                 .strength(1.5f)
-                .sound(SoundType.WOOD)
+                .sound(BlockSoundSets.WOOD)
                 .noOcclusion();
     }
 
@@ -219,7 +223,7 @@ public class ModArchitecturalBlocks {
                 .setId(key)
                 .noOcclusion()
                 .strength(2.0f)
-                .sound(SoundType.GLASS);
+    .sound(/*SoundType.GLASS*/BlockSoundSets.GLASS);
     }
 
     private static BlockBehaviour.Properties createWoodenPaneProps(ResourceKey<Block> key) {
@@ -227,7 +231,7 @@ public class ModArchitecturalBlocks {
                 .setId(key)
                 .noOcclusion()
                 .strength(2.0f)
-                .sound(SoundType.WOOD);
+                .sound(BlockSoundSets.WOOD);
     }
 
     public static void register() {}

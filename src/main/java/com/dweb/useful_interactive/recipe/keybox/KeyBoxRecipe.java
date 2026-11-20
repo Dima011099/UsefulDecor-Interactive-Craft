@@ -8,6 +8,7 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.world.item.crafting.RecipeSerializer;
 
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.HolderSet;
 import net.minecraft.core.NonNullList;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -95,7 +96,7 @@ public class KeyBoxRecipe implements Recipe<RecipeInput> {
     }
 
     public NonNullList<Ingredient> getIngredients() {
-        NonNullList<Ingredient> ingredients = NonNullList.withSize(pattern.length * pattern[0].length(), Ingredient.of());//Ingredient.ofItems()
+    NonNullList<Ingredient> ingredients = NonNullList.withSize(pattern.length * pattern[0].length(), Ingredient.of(HolderSet.empty()));//Ingredient.of()
 
         for (int y = 0; y < pattern.length; y++) {
             String row = pattern[y];
@@ -104,7 +105,7 @@ public class KeyBoxRecipe implements Recipe<RecipeInput> {
                 int index = y * row.length() + x;
 
                 if (c == ' ') {
-                    ingredients.set(index, Ingredient.of());
+                    ingredients.set(index, Ingredient.of(HolderSet.empty()));//Ingredient.of()
                 } else {
                     ingredients.set(index, key.get(c)); // key.get(c) → Ingredient
                 }

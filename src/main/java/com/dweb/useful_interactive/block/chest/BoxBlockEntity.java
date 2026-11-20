@@ -6,7 +6,7 @@ import com.dweb.useful_interactive.registry.blockentites.ModBlockEntites;
 import com.mojang.serialization.Codec;
 
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.HolderLookup;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.core.NonNullList;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
@@ -122,7 +122,7 @@ public class BoxBlockEntity extends RandomizableContainerBlockEntity implements 
     }
 
     @Override
-    public CompoundTag getUpdateTag(HolderLookup.Provider registries) {
+    public CompoundTag getUpdateTag(/*HolderLookup.Provider*/HolderGetter.Provider registries) {
         CompoundTag tag = new CompoundTag();
         tag.putBoolean("closed", this.isLocked());
          if(lock.hasKey())

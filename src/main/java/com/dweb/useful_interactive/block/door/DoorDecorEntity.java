@@ -6,7 +6,7 @@ import com.dweb.useful_interactive.registry.blockentites.ModBlockEntites;
 import com.mojang.serialization.Codec;
 
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.HolderLookup;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
@@ -64,7 +64,7 @@ public class DoorDecorEntity extends BlockEntity implements ILockableManager {
     }
 
     @Override
-    public CompoundTag getUpdateTag(HolderLookup.Provider registries) {
+    public CompoundTag getUpdateTag(HolderGetter.Provider/*HolderLookup.Provider*/ registries) {
         //return createNbt(registries);
         CompoundTag tag = new CompoundTag();
         tag.putBoolean("is_locked", this.isLocked());
