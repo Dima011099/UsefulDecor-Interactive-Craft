@@ -4,12 +4,8 @@ import com.dweb.useful_interactive.block.door.DoorDecor;
 import com.dweb.useful_interactive.block.window.HorizontalDecorativePaneBlock;
 import com.dweb.useful_interactive.block.window.HorizontalPaneBlock;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.level.block.Block;/* 
-import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.DoubleBlockCombiner.BlockType;
-import net.minecraft.world.level.block.sounds.BlockSoundSet;*/
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.sounds.BlockSoundSets;
-//import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.material.MapColor;

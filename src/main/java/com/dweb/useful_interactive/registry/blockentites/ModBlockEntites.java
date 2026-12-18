@@ -6,6 +6,7 @@ import com.dweb.useful_interactive.registry.blocks.ModUtilityBlocks;
 
 
 import com.dweb.useful_interactive.UsefulDecorMod;
+import com.dweb.useful_interactive.block.barometer.BarometerBlockEntity;
 import com.dweb.useful_interactive.block.chest.BoxBlockEntity;
 import com.dweb.useful_interactive.block.clock.WallClockBlockEntity;
 import com.dweb.useful_interactive.block.door.DoorDecorEntity;
@@ -96,6 +97,15 @@ public static final  BlockEntityType<WallClockBlockEntity> WALL_CLOCK = Registry
         ModUtilityBlocks.VAMPIRE_WALL_CLOCK_BLOCK,
         ModUtilityBlocks.VINTAGE_WALL_CLOCK_BLOCK
 
+    ).build()
+);
+
+public static final  BlockEntityType<BarometerBlockEntity> BAROMETER_ENTITY_TYPE = Registry.register(
+    BuiltInRegistries.BLOCK_ENTITY_TYPE,
+    Identifier.fromNamespaceAndPath(UsefulDecorMod.MOD_ID, "barometer_be"),
+    FabricBlockEntityTypeBuilder.create(
+        BarometerBlockEntity::new,
+        ModUtilityBlocks.BAROMETER_BASE_BLOCK
     ).build()
 );
 

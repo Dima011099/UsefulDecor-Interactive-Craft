@@ -44,6 +44,8 @@ public class ModUtilityBlocks {
         public static final ResourceKey<Block> SPIDER_TRASHCAN_KEY = ModBlocks.createBlockKey("spider_trashcan");
         public static final ResourceKey<Block> VAMPIRE_TRASHCAN_KEY = ModBlocks.createBlockKey("vampire_trashcan");
 
+        public static final ResourceKey<Block> BAROMETER_BASE_KEY = ModBlocks.createBlockKey("barometer_base");
+
         // --- Block Instances ---
 
         public static final Block BATANIC_TABLE_BLOCK = ModBlocks.registerBlock(
@@ -150,6 +152,12 @@ public class ModUtilityBlocks {
         public static final Block VAMPIRE_TRASHCAN_BLOCK = ModBlocks.registerBlock(
                 new Trash(BlockBehaviour.Properties.of().setId(VAMPIRE_TRASHCAN_KEY).strength(4.0f, 50.0f)), 
                 VAMPIRE_TRASHCAN_KEY
+        );
+
+
+        public static final Block BAROMETER_BASE_BLOCK = ModBlocks.registerBlock(
+                new Trash(BlockBehaviour.Properties.of().setId(BAROMETER_BASE_KEY).strength(4.0f, 50.0f)), 
+                BAROMETER_BASE_KEY
         );
 
 
