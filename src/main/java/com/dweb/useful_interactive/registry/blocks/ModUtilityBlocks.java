@@ -1,6 +1,7 @@
 package com.dweb.useful_interactive.registry.blocks;
 
 import com.dweb.useful_interactive.UsefulDecorMod;
+import com.dweb.useful_interactive.block.barometer.BarometerBlock;
 import com.dweb.useful_interactive.block.clock.WallClockBlock;
 import com.dweb.useful_interactive.block.keybox.KeyBoxBlock;
 import com.dweb.useful_interactive.block.trash.Trash;
@@ -155,11 +156,12 @@ public class ModUtilityBlocks {
         );
 
 
+
+
         public static final Block BAROMETER_BASE_BLOCK = ModBlocks.registerBlock(
-                new Trash(BlockBehaviour.Properties.of().setId(BAROMETER_BASE_KEY).strength(4.0f, 50.0f)), 
+                new BarometerBlock(BlockBehaviour.Properties.of().setId(BAROMETER_BASE_KEY).strength(4.0f, 50.0f)), 
                 BAROMETER_BASE_KEY
         );
-
 
         /**
         * Initializes the utility blocks registry class.

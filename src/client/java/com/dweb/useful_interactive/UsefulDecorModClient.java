@@ -1,6 +1,7 @@
 package com.dweb.useful_interactive;
 
 import com.dweb.useful_interactive.registry.blockentites.ModBlockEntites;
+import com.dweb.useful_interactive.renders.BarometerRenderer;
 import com.dweb.useful_interactive.ui.KeyCabinetScreen;
 import com.dweb.useful_interactive.ui.ModScreenHandlers;
 
@@ -17,5 +18,7 @@ public class UsefulDecorModClient implements ClientModInitializer {
 	public void onInitializeClient() {
 		MenuScreens.register((WritableRegistry<MenuScreens.ScreenConstructor<?, ?>>)BuiltInClientRegistries.MENU_SCREEN,ModScreenHandlers.KEY_CABINET, KeyCabinetScreen::new);
         BlockEntityRenderers.register((WritableRegistry<BlockEntityRendererProvider<?, ?>>)BuiltInClientRegistries.BLOCK_ENTITY_RENDERER,ModBlockEntites.WALL_CLOCK, WallClockRenderer::new);
+
+		BlockEntityRenderers.register((WritableRegistry<BlockEntityRendererProvider<?, ?>>)BuiltInClientRegistries.BLOCK_ENTITY_RENDERER, ModBlockEntites.BAROMETER_ENTITY_TYPE, BarometerRenderer::new);
 	}
 }
