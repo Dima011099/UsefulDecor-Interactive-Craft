@@ -32,7 +32,9 @@
       "useful_interactive:space_wall_clock",
       "useful_interactive:spider_wall_clock",
       "useful_interactive:vampire_wall_clock",
-      "useful_interactive:vintage_wall_clock"
+      "useful_interactive:vintage_wall_clock",
+      
+      "useful_interactive:barometer_base"
     ]
   }
 }

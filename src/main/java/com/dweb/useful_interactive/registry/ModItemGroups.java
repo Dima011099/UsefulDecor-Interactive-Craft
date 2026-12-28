@@ -104,6 +104,9 @@ public class ModItemGroups {
                         entries.accept(ModUtilityBlocks.VAMPIRE_WALL_CLOCK_BLOCK);
                         entries.accept(ModUtilityBlocks.VINTAGE_WALL_CLOCK_BLOCK);
 
+                        /* Barometer */
+                        entries.accept(ModUtilityBlocks.BAROMETER_BASE_BLOCK);
+
                         /* Trash Can */
                         entries.accept(ModUtilityBlocks.TRASH_BLOCK);
                         entries.accept(ModUtilityBlocks.DARK_TRASHCAN_BLOCK);
