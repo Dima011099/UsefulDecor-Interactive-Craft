@@ -136,5 +136,7 @@
     "block.useful_interactive.desert_terracotta_grate": "Терракотовая решетка",
     "item.useful_interactive.desert_terracotta_grate": "Терракотовая решетка",
     "block.useful_interactive.desert_wood_louver": "Пустынные жалюзи",
-    "item.useful_interactive.desert_wood_louver": "Пустынные жалюзи"
+    "item.useful_interactive.desert_wood_louver": "Пустынные жалюзи",
+
+     "item.useful_interactive.barometer_base": "Барометр"
 }
