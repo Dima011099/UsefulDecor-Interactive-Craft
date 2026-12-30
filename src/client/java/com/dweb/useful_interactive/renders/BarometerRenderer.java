@@ -31,7 +31,7 @@ public class BarometerRenderer implements BlockEntityRenderer<BarometerBlockEnti
 
     private static final Map<WeatherIcon, Identifier> WEATHER_TEXTURES = new EnumMap<>(WeatherIcon.class);
     private static final Identifier BATTERY_FILL_TEXTURE = Identifier.fromNamespaceAndPath(
-            UsefulDecorMod.MOD_ID, "textures/block/barometer_base.png"
+            UsefulDecorMod.MOD_ID, "textures/block/barometer/arrow.png"
     );
 
     static {
@@ -81,54 +81,55 @@ public class BarometerRenderer implements BlockEntityRenderer<BarometerBlockEnti
         collector.submitCustomGeometry(poseStack, RenderTypes.entityCutout(leftTex), (currentPose, consumer) -> {
             Matrix4f matrix = new Matrix4f(currentPose.pose());
             setupFrontMatrix(matrix, state);
-            buildSafeQuad(matrix, consumer, /*-0.31f, -0.09f, -0.11f, 0.11f*/-0.24f, -0.09f, -0.075f, 0.075f, 0.0f, 1.0f, 255, 255, 255, 255);
+            buildSafeQuad(matrix, consumer, -0.24f, -0.09f, -0.075f, 0.075f, 0.0f, 1.0f, 1.0f, 255, 255, 255, 255);
         });
 
         // 2. Правое окошко — следующая погода
         collector.submitCustomGeometry(poseStack, RenderTypes.entityCutout(rightTex), (currentPose, consumer) -> {
             Matrix4f matrix = new Matrix4f(currentPose.pose());
             setupFrontMatrix(matrix, state);
-            buildSafeQuad(matrix, consumer, /*0.09f, 0.31f, -0.11f, 0.11f*/0.09f, 0.24f, -0.075f, 0.075f, 0.0f, 1.0f, 255, 255, 255, 255);
+            buildSafeQuad(matrix, consumer, 0.09f, 0.24f, -0.075f, 0.075f, 0.0f,1.0f, 1.0f, 255, 255, 255, 255);
         });
 
         // 3. Центральная шкала-«батарейка»
         if (state.chargeProgress > 0.001f) {
-            collector.submitCustomGeometry(poseStack, RenderTypes.entitySolid(BATTERY_FILL_TEXTURE), (currentPose, consumer) -> {
+            collector.submitCustomGeometry(poseStack, RenderTypes.entityCutout(BATTERY_FILL_TEXTURE), (currentPose, consumer) -> {
                 Matrix4f matrix = new Matrix4f(currentPose.pose());
                 setupFrontMatrix(matrix, state);
 
-                float minY = -0.11f;
-                float fullHeight = 0.22f;
-                float currentMaxY = minY + (fullHeight * state.chargeProgress);
+                // Точный размер центрального выреза: ширина 0.136f (от -0.068f до +0.068f), высота 0.068f (от -0.034f до +0.034f)
+                float minX = -0.068f;
+                float fullWidth = 0.136f;
+                float currentMaxX = minX + (fullWidth * state.chargeProgress);
 
-                buildSafeQuad(matrix, consumer, -0.03f, 0.03f, minY, currentMaxY, 0.002f, state.chargeProgress, 255, 255, 255, 255);
+                float minY = -0.034f;
+                float maxY = 0.034f;
+
+                buildSafeQuad(matrix, consumer, minX, currentMaxX, minY, maxY, 0.002f, state.chargeProgress, 1.0f, 255, 255, 255, 255);
             });
-
-       }
+        }
     }
 
-private void setupFrontMatrix(Matrix4f matrix, BarometerRenderState state) {
-    matrix.translate(0.5f, 0.5f, 0.5f);
-    switch (state.facing) {
-        case NORTH -> matrix.rotate(Axis.YP.rotationDegrees(180.0f));
-        case WEST -> matrix.rotate(Axis.YP.rotationDegrees(-90.0f));
-        case EAST -> matrix.rotate(Axis.YP.rotationDegrees(90.0f));
-        default -> { } // SOUTH смотрит на +Z без поворота
+    private void setupFrontMatrix(Matrix4f matrix, BarometerRenderState state) {
+        matrix.translate(0.5f, 0.5f, 0.5f);
+        switch (state.facing) {
+            case NORTH -> matrix.rotate(Axis.YP.rotationDegrees(180.0f));
+            case WEST -> matrix.rotate(Axis.YP.rotationDegrees(-90.0f));
+            case EAST -> matrix.rotate(Axis.YP.rotationDegrees(90.0f));
+            default -> { } // SOUTH смотрит на +Z без поворота
+        }
+        matrix.translate(0.0f, 0.0f, -0.485f);
     }
-    // Передняя грань настенной панели находится на 15/16 блока (0.5 - 1/16 = 0.4375 от центра)
-    matrix.translate(0.0f, 0.0f, -0.485f);
-}
-
-
+    
     private void buildSafeQuad(Matrix4f matrix, VertexConsumer consumer,
                                float minX, float maxX, float minY, float maxY,
-                               float z, float vFill, int r, int g, int b, int a) {
+                               float z, float uFill, float vFill, int r, int g, int b, int a) {
         float vTop = 1.0f - vFill;
 
-        // Вершины заданы против часовой стрелки (CCW), чтобы лицевая сторона смотрела наружу (+Z)
         consumer.addVertex(matrix, minX, minY, z).setColor(r, g, b, a).setUv(0f, 1f).setOverlay(OverlayTexture.NO_OVERLAY).setLight(LightCoordsUtil.FULL_SKY).setNormal(0f, 0f, 1f);
-        consumer.addVertex(matrix, maxX, minY, z).setColor(r, g, b, a).setUv(1f, 1f).setOverlay(OverlayTexture.NO_OVERLAY).setLight(LightCoordsUtil.FULL_SKY).setNormal(0f, 0f, 1f);
-        consumer.addVertex(matrix, maxX, maxY, z).setColor(r, g, b, a).setUv(1f, vTop).setOverlay(OverlayTexture.NO_OVERLAY).setLight(LightCoordsUtil.FULL_SKY).setNormal(0f, 0f, 1f);
+        consumer.addVertex(matrix, maxX, minY, z).setColor(r, g, b, a).setUv(uFill, 1f).setOverlay(OverlayTexture.NO_OVERLAY).setLight(LightCoordsUtil.FULL_SKY).setNormal(0f, 0f, 1f);
+        consumer.addVertex(matrix, maxX, maxY, z).setColor(r, g, b, a).setUv(uFill, vTop).setOverlay(OverlayTexture.NO_OVERLAY).setLight(LightCoordsUtil.FULL_SKY).setNormal(0f, 0f, 1f);
         consumer.addVertex(matrix, minX, maxY, z).setColor(r, g, b, a).setUv(0f, vTop).setOverlay(OverlayTexture.NO_OVERLAY).setLight(LightCoordsUtil.FULL_SKY).setNormal(0f, 0f, 1f);
     }
+
 }
