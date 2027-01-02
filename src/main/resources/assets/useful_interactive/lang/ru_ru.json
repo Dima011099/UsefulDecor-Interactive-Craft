@@ -138,5 +138,7 @@
     "block.useful_interactive.desert_wood_louver": "Пустынные жалюзи",
     "item.useful_interactive.desert_wood_louver": "Пустынные жалюзи",
 
-     "item.useful_interactive.barometer_base": "Барометр"
+    "item.useful_interactive.barometer_base": "Деревянный барометр",
+    "item.useful_interactive.barometer_frost": "Снежный барометр",
+    "item.useful_interactive.barometer_thunderstorm": "Гразовой барометр"
 }

@@ -105,7 +105,9 @@ public static final  BlockEntityType<BarometerBlockEntity> BAROMETER_ENTITY_TYPE
     Identifier.fromNamespaceAndPath(UsefulDecorMod.MOD_ID, "barometer_be"),
     FabricBlockEntityTypeBuilder.create(
         BarometerBlockEntity::new,
-        ModUtilityBlocks.BAROMETER_BASE_BLOCK
+        ModUtilityBlocks.BAROMETER_BASE_BLOCK,
+        ModUtilityBlocks.BAROMETER_FROST_BLOCK,
+        ModUtilityBlocks.BAROMETER_THUNDERSTORM_BLOCK
     ).build()
 );
 

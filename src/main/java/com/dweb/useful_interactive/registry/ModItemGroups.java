@@ -106,6 +106,8 @@ public class ModItemGroups {
 
                         /* Barometer */
                         entries.accept(ModUtilityBlocks.BAROMETER_BASE_BLOCK);
+                        entries.accept(ModUtilityBlocks.BAROMETER_FROST_BLOCK);
+                        entries.accept(ModUtilityBlocks.BAROMETER_THUNDERSTORM_BLOCK);
 
                         /* Trash Can */
                         entries.accept(ModUtilityBlocks.TRASH_BLOCK);

@@ -46,6 +46,8 @@ public class ModUtilityBlocks {
         public static final ResourceKey<Block> VAMPIRE_TRASHCAN_KEY = ModBlocks.createBlockKey("vampire_trashcan");
 
         public static final ResourceKey<Block> BAROMETER_BASE_KEY = ModBlocks.createBlockKey("barometer_base");
+        public static final ResourceKey<Block> BAROMETER_FROST_KEY = ModBlocks.createBlockKey("barometer_frost");
+        public static final ResourceKey<Block> BAROMETER_THUNDERSTORM_KEY = ModBlocks.createBlockKey("barometer_thunderstorm");
 
         // --- Block Instances ---
 
@@ -161,6 +163,17 @@ public class ModUtilityBlocks {
         public static final Block BAROMETER_BASE_BLOCK = ModBlocks.registerBlock(
                 new BarometerBlock(BlockBehaviour.Properties.of().setId(BAROMETER_BASE_KEY).strength(4.0f, 50.0f)), 
                 BAROMETER_BASE_KEY
+        );
+
+                
+        public static final Block BAROMETER_FROST_BLOCK = ModBlocks.registerBlock(
+                new BarometerBlock(BlockBehaviour.Properties.of().setId(BAROMETER_FROST_KEY).strength(4.0f, 50.0f)), 
+                BAROMETER_FROST_KEY
+        );
+
+        public static final Block BAROMETER_THUNDERSTORM_BLOCK = ModBlocks.registerBlock(
+                new BarometerBlock(BlockBehaviour.Properties.of().setId(BAROMETER_THUNDERSTORM_KEY).strength(4.0f, 50.0f)), 
+                BAROMETER_THUNDERSTORM_KEY
         );
 
         /**
